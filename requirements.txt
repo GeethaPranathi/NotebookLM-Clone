@@ -1,0 +1,6 @@
+flask
+google-genai
+pypdf
+python-dotenv
+requests
+beautifulsoup4

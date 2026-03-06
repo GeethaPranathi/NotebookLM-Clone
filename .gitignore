@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+uploads/*.pdf
+uploads/*.PDF
+*.pyc
+.vscode/
